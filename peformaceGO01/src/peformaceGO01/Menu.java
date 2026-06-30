@@ -12,10 +12,8 @@ public class Menu {
 	
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		
-		
 
-			int opcao;
+		int opcao;
 			
 
 			
@@ -43,7 +41,7 @@ public class Menu {
 					leia.nextLine();
 					}catch(InputMismatchException e) {
 						opcao = -1;
-						System.out.println("Digite um numero inteiro entre 1 e 8");
+						System.out.println("Digite um numero inteiro entre 1 e 5");
 						leia.nextLine();
 					}
 				
@@ -59,26 +57,32 @@ public class Menu {
 			 
 			 case 1:
 				 System.out.println("Criar Conta:\n\n");
+
 				 break;
 			 case 2:
 				 System.out.println("Listar Produtos:\n\n");
+
 				 break;
 			 case 3:
 				 System.out.println("Cadastrar Produtos:\n\n");
+
 				 break;
 			 case 4:
 				 System.out.println("Atualizar Produtos:\n\n");
+
 				 break;
 			 case 5:
 				 System.out.println("Deletar Produtos:\n\n");
+
 				 break;
 			default:
 				System.out.println("Opção invalida!\n");
+
 				break;		 
 			 
 			 }	
 			
-			}
+		}
 				
 	}
 }
